@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as a}from"./chunks/framework.2e-g_11C.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"docs/CONTRIBUTING.md","filePath":"docs/CONTRIBUTING.md"}'),o={name:"docs/CONTRIBUTING.md"};function s(c,r,n,d,p,_){return t(),a("div")}const N=e(o,[["render",s]]);export{m as __pageData,N as default};
